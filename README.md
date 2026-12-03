@@ -47,3 +47,14 @@ MIT
 <p align="center">
   <sub>⚡ Built as part of a portfolio of real-world projects across Full-Stack, AI/Data, Mobile, and Systems</sub>
 </p>
+
+## 🚀 How to Run
+
+### Start the Application
+npm start  # runs on port 3200, API at /api/jobs
+
+### Seed/Initialize Data
+npm run simulate -- 50  # prefill 50 jobs with history
+
+### Run Tests
+npm test  # runs unit tests for job queue logic
