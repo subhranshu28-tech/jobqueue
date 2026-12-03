@@ -1,0 +1,16 @@
+{
+  "name": "jobqueue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Durable SQLite-backed background job queue with HTTP API, worker pool, and CLI",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "cli": "node src/cli.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
